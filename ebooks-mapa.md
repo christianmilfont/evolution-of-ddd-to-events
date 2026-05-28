@@ -57,7 +57,7 @@ Kafka-centric systems
 
 # Building Event-Driven Microservices
 ### A aplicação prática dos conceitos modernos
-<img width="1627" height="711" alt="image" src="https://github.com/user-attachments/assets/99ef2562-9645-4aaa-a167-8606f0f36d66" />
+<img width="1404" height="644" alt="image" src="https://github.com/user-attachments/assets/8f4a5c7e-c643-49fe-b9ab-e898ab7a66d2" />
 
 
 ## Grande questionamento
